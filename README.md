@@ -81,14 +81,6 @@ For the full content pipeline (`postready`), install all four: `content`, `post`
 
 ---
 
-## What was scrubbed
-
-If you're curious what came out: real names, company names, course/product names, a personal newsletter address, real client emails used as samples, and a handful of distinctive turns of phrase from the original author's actual posts. The skill *methodology* — the workflows, decision trees, AI-tells filtering, register handling, formatting rules — is unchanged.
-
-The two voice-tuned skills (`post`, `email`) were converted from "tuned to one specific person" into "template for any person to tune to themselves." Same structure, same logic, but with placeholders where the personal stuff used to live.
-
----
-
 ## License
 
 Released under the MIT License — see the [LICENSE](./LICENSE) file. Short version: use these freely, adapt them, share them, ship them in your own products. No attribution required, but appreciated.
